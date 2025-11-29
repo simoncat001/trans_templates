@@ -1,0 +1,107 @@
+{
+  "file": {
+    "path": "D:\\Data\\Code\\remote_trans\\data\\同步辐射\\det90_0_00002.cbf",
+    "name": "det90_0_00002.cbf",
+    "size_bytes": 2499271
+  },
+  "summary": {
+    "cbf_version": "VERSION 1.5, CBFlib v0.7.8 - PILATUS detectors",
+    "header_convention": "PILATUS_1.2",
+    "timestamp": "2024-06-03T06:55:25.552",
+    "detector": {
+      "model": "PILATUS3 2M, S/N 24-0153",
+      "distance_m": 0.257,
+      "pixel_size_m": {
+        "x": 0.000172,
+        "y": 0.000172
+      },
+      "sensor": "sensor, thickness 0.001000 m",
+      "sensor_thickness_m": 0.001,
+      "n_excluded_pixels": 89
+    },
+    "beam": {
+      "wavelength_A": 0.05472,
+      "photon_energy_eV": 226579.31000219347,
+      "beam_xy_pixels": [
+        737.5,
+        851.13
+      ]
+    },
+    "acquisition": {
+      "exposure_time_s": 0.2,
+      "exposure_period_s": 0.2,
+      "tau_s": 0.0,
+      "start_angle_deg": 0.0,
+      "angle_increment_deg": 1.0,
+      "phi_deg": 0.0,
+      "threshold_eV": 4024.0
+    },
+    "calibration_files": {
+      "excluded_pixels": "badpix_mask.tif",
+      "flat_field": "FF_p24-0153_E8048_T4024_vrf_m0p100.tif",
+      "trim_file": "p24-0153_E8048_T4024.bin",
+      "image_path": "/ramdisk/data/bl03b1/",
+      "ratecorr_lut_directory": "ContinuousStandard_v1.1",
+      "retrigger_mode": 1,
+      "gain_setting": "autog (vrf = 1.000)"
+    },
+    "counting": {
+      "count_cutoff": 859998.0
+    },
+    "binary_payload": {
+      "Content-Type": "application/octet-stream",
+      "conversions": "x-CBF_BYTE_OFFSET",
+      "Content-Transfer-Encoding": "BINARY",
+      "X-Binary-Size": 2493749,
+      "X-Binary-ID": "1",
+      "X-Binary-Element-Type": "signed 32-bit integer",
+      "X-Binary-Element-Byte-Order": "LITTLE_ENDIAN",
+      "Content-MD5": "eyos/ekgkLtTql+ZlIdGVw==",
+      "X-Binary-Number-of-Elements": 2476525,
+      "X-Binary-Size-Fastest-Dimension": 1475,
+      "X-Binary-Size-Second-Dimension": 1679,
+      "X-Binary-Size-Padding": 4095,
+      "bytes_per_element": 1.006954906572718
+    }
+  },
+  "cbf_header": {
+    "CBF": "VERSION 1.5, CBFlib v0.7.8 - PILATUS detectors",
+    "_array_data.header_convention": "PILATUS_1.2",
+    "Detector": "PILATUS3 2M, S/N 24-0153",
+    "Pixel_size": "172e-6 m x 172e-6 m",
+    "Silicon": "sensor, thickness 0.001000 m",
+    "Exposure_time": "0.2000000 s",
+    "Exposure_period": "0.2000000 s",
+    "Tau": "0 s",
+    "Count_cutoff": "859998 counts",
+    "Threshold_setting": "4024 eV",
+    "Gain_setting": "autog (vrf = 1.000)",
+    "N_excluded_pixels": "89",
+    "Excluded_pixels": "badpix_mask.tif",
+    "Flat_field": "FF_p24-0153_E8048_T4024_vrf_m0p100.tif",
+    "Trim_file": "p24-0153_E8048_T4024.bin",
+    "Image_path": "/ramdisk/data/bl03b1/",
+    "Ratecorr_lut_directory": "ContinuousStandard_v1.1",
+    "Retrigger_mode": "1",
+    "Wavelength": "0.05472 A",
+    "Detector_distance": "0.25700 m",
+    "Beam_xy": "(737.50, 851.13) pixels",
+    "Start_angle": "0.0000 deg.",
+    "Angle_increment": "1.0000 deg.",
+    "Phi": "0.0000 deg."
+  },
+  "binary_section": {
+    "Content-Type": "application/octet-stream",
+    "conversions": "x-CBF_BYTE_OFFSET",
+    "Content-Transfer-Encoding": "BINARY",
+    "X-Binary-Size": "2493749",
+    "X-Binary-ID": "1",
+    "X-Binary-Element-Type": "signed 32-bit integer",
+    "X-Binary-Element-Byte-Order": "LITTLE_ENDIAN",
+    "Content-MD5": "eyos/ekgkLtTql+ZlIdGVw==",
+    "X-Binary-Number-of-Elements": "2476525",
+    "X-Binary-Size-Fastest-Dimension": "1475",
+    "X-Binary-Size-Second-Dimension": "1679",
+    "X-Binary-Size-Padding": "4095"
+  }
+}
